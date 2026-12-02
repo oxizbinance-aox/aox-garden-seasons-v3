@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Garden Seasons — Plant, Tend, Feast</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #efe3c8; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: 1280px; height: 720px; box-shadow: 0 12px 40px rgba(60, 35, 10, .35); }
+  canvas { display: block; width: 1280px; height: 720px; background: #fbf3e4; cursor: pointer; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center; color: #6b4a2a; font-size: 13px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Garden Seasons — click a plot to plant, water or harvest · keys 1–8 pick seeds · Space ends the day</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
